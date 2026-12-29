@@ -38,3 +38,19 @@ This project aims to detect infrastructure anomalies, monitor system performance
 **Institution:** Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology
 
 **Project Type:** B.Tech CSE Minor Project
+## ?? Application Screenshots
+
+### Login Screen
+![Login Screen](screenshots/login.png)
+
+### Infrastructure Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Anomaly Detection
+![Anomaly Detection](screenshots/anomaly_detection.png)
+
+### Knowledge Graph
+![Knowledge Graph](screenshots/knowledge_graph.png)
+
+### Root Cause Analysis
+![Root Cause Analysis](screenshots/root_cause_analysis.png)
