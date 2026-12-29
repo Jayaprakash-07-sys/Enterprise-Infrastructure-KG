@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # enterprise_infrastructure_kg
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Enterprise-Infrastructure-KG
+Enterprise Infrastructure Knowledge Graph for Intelligent Troubleshooting
+>>>>>>> 23dc2603b991198563eb1437b81d3ebb7cc26057
