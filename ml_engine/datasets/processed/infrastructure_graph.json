@@ -1,0 +1,76 @@
+{
+    "directed": true,
+    "multigraph": false,
+    "graph": {},
+    "nodes": [
+        {
+            "type": "Network",
+            "id": "Network"
+        },
+        {
+            "type": "Gateway",
+            "id": "API_Gateway"
+        },
+        {
+            "type": "Application",
+            "id": "Application_Server"
+        },
+        {
+            "type": "Database",
+            "id": "Database_Server"
+        },
+        {
+            "type": "Storage",
+            "id": "Storage_Server"
+        },
+        {
+            "type": "Server",
+            "id": "Server_01"
+        },
+        {
+            "type": "Server",
+            "id": "Server_02"
+        },
+        {
+            "type": "Server",
+            "id": "Server_03"
+        }
+    ],
+    "links": [
+        {
+            "relationship": "DEPENDS_ON",
+            "source": "API_Gateway",
+            "target": "Network"
+        },
+        {
+            "relationship": "DEPENDS_ON",
+            "source": "Application_Server",
+            "target": "API_Gateway"
+        },
+        {
+            "relationship": "DEPENDS_ON",
+            "source": "Database_Server",
+            "target": "Application_Server"
+        },
+        {
+            "relationship": "DEPENDS_ON",
+            "source": "Storage_Server",
+            "target": "Database_Server"
+        },
+        {
+            "relationship": "DEPENDS_ON",
+            "source": "Server_01",
+            "target": "Application_Server"
+        },
+        {
+            "relationship": "DEPENDS_ON",
+            "source": "Server_02",
+            "target": "Database_Server"
+        },
+        {
+            "relationship": "DEPENDS_ON",
+            "source": "Server_03",
+            "target": "Storage_Server"
+        }
+    ]
+}

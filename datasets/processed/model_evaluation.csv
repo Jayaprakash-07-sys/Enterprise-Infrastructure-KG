@@ -1,0 +1,2 @@
+Accuracy,Precision,Recall,F1_Score,False_Positive_Rate,True_Negatives,False_Positives,False_Negatives,True_Positives
+0.9886363636363636,0.963855421686747,1.0,0.9815950920245399,0.016304347826086956,181,3,0,80

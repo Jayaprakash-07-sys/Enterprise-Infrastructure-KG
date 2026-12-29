@@ -1,0 +1,4 @@
+root_cause,affected_component,identified_problem,recommended_action,priority
+Database_Server,Storage_Server,Database infrastructure issue,"Check database connectivity, query performance and service status.",Critical
+Database_Server,Server_03,Database infrastructure issue,"Check database connectivity, query performance and service status.",Critical
+Database_Server,Server_02,Database infrastructure issue,"Check database connectivity, query performance and service status.",Critical

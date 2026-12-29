@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="relationship" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Network">
+      <data key="d0">Network</data>
+    </node>
+    <node id="API_Gateway">
+      <data key="d0">Gateway</data>
+    </node>
+    <node id="Application_Server">
+      <data key="d0">Application</data>
+    </node>
+    <node id="Database_Server">
+      <data key="d0">Database</data>
+    </node>
+    <node id="Storage_Server">
+      <data key="d0">Storage</data>
+    </node>
+    <node id="Server_01">
+      <data key="d0">Server</data>
+    </node>
+    <node id="Server_02">
+      <data key="d0">Server</data>
+    </node>
+    <node id="Server_03">
+      <data key="d0">Server</data>
+    </node>
+    <edge source="API_Gateway" target="Network">
+      <data key="d1">DEPENDS_ON</data>
+    </edge>
+    <edge source="Application_Server" target="API_Gateway">
+      <data key="d1">DEPENDS_ON</data>
+    </edge>
+    <edge source="Database_Server" target="Application_Server">
+      <data key="d1">DEPENDS_ON</data>
+    </edge>
+    <edge source="Storage_Server" target="Database_Server">
+      <data key="d1">DEPENDS_ON</data>
+    </edge>
+    <edge source="Server_01" target="Application_Server">
+      <data key="d1">DEPENDS_ON</data>
+    </edge>
+    <edge source="Server_02" target="Database_Server">
+      <data key="d1">DEPENDS_ON</data>
+    </edge>
+    <edge source="Server_03" target="Storage_Server">
+      <data key="d1">DEPENDS_ON</data>
+    </edge>
+  </graph>
+</graphml>
