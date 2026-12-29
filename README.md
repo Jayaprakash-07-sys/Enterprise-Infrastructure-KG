@@ -1,22 +1,40 @@
-<<<<<<< HEAD
-# enterprise_infrastructure_kg
+# Enterprise Infrastructure Knowledge Graph for Intelligent Troubleshooting
 
-A new Flutter project.
+An intelligent infrastructure monitoring and troubleshooting system integrating Machine Learning, Knowledge Graphs, Flutter, and FastAPI.
 
-## Getting Started
+## Project Overview
 
-This project is a starting point for a Flutter application.
+This project aims to detect infrastructure anomalies, monitor system performance, analyse infrastructure relationships, and support intelligent troubleshooting through machine learning and knowledge graph technologies.
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Frontend:** Flutter and Dart
+- **Backend:** Python and FastAPI
+- **Machine Learning:** Scikit-learn and TensorFlow Lite
+- **Knowledge Representation:** Knowledge Graph
+- **Authentication:** JWT
+- **Cloud Integration:** AWS
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# Enterprise-Infrastructure-KG
-Enterprise Infrastructure Knowledge Graph for Intelligent Troubleshooting
->>>>>>> 23dc2603b991198563eb1437b81d3ebb7cc26057
+## Machine Learning Results
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 98.86% |
+| Precision | 96.39% |
+| Recall | 100% |
+| F1-Score | 98.16% |
+| False Positive Rate | 1.63% |
+
+## Future Enhancements
+
+- Multi-database integration.
+- Real-time enterprise telemetry.
+- Graph-based root cause prediction.
+- Failure propagation analysis.
+- Explainable troubleshooting recommendations.
+
+## Project Information
+
+**Institution:** Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology
+
+**Project Type:** B.Tech CSE Minor Project
